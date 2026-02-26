@@ -26,3 +26,10 @@ for i in range(total):
     else:
         print("Incorrect!\n")
         errores = errores + 1
+
+accuracy = (correctas / total) * 100
+
+print("Test Finished!")
+print("Total Mistakes:", errores)
+print("Accuracy:", round(accuracy, 2), "%")
+#finish(: )
